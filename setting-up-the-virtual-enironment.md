@@ -7,4 +7,3 @@ Once you are in the project directory, the next step is to setup the virtual env
 (venv)  
 /SDV602/Simplegame
 ```
-5. Install PySimpleGUI with "pip install PySimpleGUI" in the command line.
